@@ -14,7 +14,7 @@
   </p>
 </div>
 
-Sobre mí
+## Sobre mí
 
 Soy Ingeniero de Software con más de 5 años de experiencia en desarrollo web y móvil, especializado en inteligencia artificial generativa, RAG, visión por computadora y automatización.
 
@@ -22,7 +22,7 @@ He trabajado integrando modelos de OpenAI, Gemini y Grok mediante Python y FastA
 
 Mi objetivo es convertir modelos y prototipos de IA en soluciones útiles: desde la preparación de datos y la evaluación hasta su integración en aplicaciones web y móviles.
 
-Tecnologías principales
+## Tecnologías principales
 
 Inteligencia artificial y datos
 
@@ -40,9 +40,9 @@ Cloud
 
 
 
-Proyectos destacados de IA
+## Proyectos destacados de IA
 
-🇪🇨 Ecuador Historical Generator & Validator
+🇪🇨 **Ecuador Historical Generator & Validator**
 
 Sistema multimodal desarrollado como Trabajo de Fin de Máster para generar y evaluar contenido histórico del Ecuador.
 
@@ -56,7 +56,7 @@ Evaluación con seis métricas automáticas, un instrumento de 21 preguntas y ci
 
 Validación mediante fuentes bibliográficas y especialistas en historia ecuatoriana.
 
-📚 Niños Lectores
+📚 **Niños Lectores**
 
 Flujo de creación editorial asistido por IA para producir cuentos educativos dirigidos a niños de 0 a 5 años.
 
@@ -68,7 +68,7 @@ Automatización de paquetes editoriales y publicación en múltiples formatos.
 
 Landing page para promoción, captación de leads y conexión con canales de venta.
 
-🐕 Clasificador de razas de perros
+🐕 **Clasificador de razas de perros**
 
 Proyecto de visión por computadora para identificar razas de perros a partir de imágenes.
 
@@ -78,7 +78,7 @@ Pipeline de preprocesamiento e inferencia.
 
 Despliegue interactivo mediante Streamlit.
 
-🎨 HumanFace Generator
+🎨 **HumanFace Generator**
 
 Aplicación Flutter que integra una red neuronal generativa para transformar bocetos en aproximaciones faciales.
 
@@ -88,9 +88,9 @@ Procesamiento asíncrono de nuevos trazos.
 
 Regeneración progresiva del rostro en tiempo real.
 
-Experiencia profesional
+## Experiencia profesional
 
-Software Engineer — CoreApps
+**Software Engineer — CoreApps**
 
 México | abril de 2023 – febrero de 2026
 
@@ -100,13 +100,13 @@ Diseño, desarrollo y despliegue de nueve módulos móviles para la gestión de 
 
 Integración de servicios REST y soluciones multiplataforma desde la implementación hasta el despliegue.
 
-Formación
+## Formación
 
 Máster Oficial en Inteligencia Artificial — UNIR, 2025–2026.
 
 Ingeniería de Software — Universidad de las Fuerzas Armadas ESPE, 2022.
 
-Certificaciones destacadas
+## Certificaciones destacadas
 
 Oracle Cloud Infrastructure 2025 Certified Application Integration Professional.
 
@@ -118,14 +118,7 @@ Azure Fundamentals y AWS Cloud Practitioner — UNIR.
 
 Scrum Master y Scrum Fundamentals.
 
-Estadísticas de GitHub
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gabonauta&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub de Alex Espinosa" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabonauta&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más utilizados por Alex Espinosa" />
-</div>
-
-Contacto
+## Contacto
 
 📍 Quito, Ecuador
 
