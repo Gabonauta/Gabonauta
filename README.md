@@ -1,131 +1,72 @@
 <div align="center">
-  <img src="https://github.com/Gabonauta.png" width="145" alt="Fotografía de Alex Espinosa" />
+  <img src="https://github.com/Gabonauta.png" width="150" alt="Fotografía de Alex Espinosa" style="border-radius: 50%;" />
 
-  <h1>Hola, soy Alex Espinosa 👋</h1>
-
-  <h3>Ingeniero de Software | IA Generativa | Machine Learning | RAG</h3>
+  <h1>👋 Hola, soy Alex Espinosa</h1>
+  <h3>Mobile Developer | Flutter · Android · iOS</h3>
 
   <p>
     <a href="mailto:alexef1998@live.com">
-      <img src="https://img.shields.io/badge/Email-alexef1998%40live.com-169C9C?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Correo electrónico" />
+      <img src="https://img.shields.io/badge/Email-alexef1998%40live.com-169C9C?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Correo electrónico" />
     </a>
-    <img src="https://img.shields.io/badge/Ubicación-Quito%2C%20Ecuador-102A43?style=flat-square&logo=googlemaps&logoColor=white" alt="Quito, Ecuador" />
-    <img src="https://img.shields.io/badge/Experiencia-5%2B%20años-2F5597?style=flat-square" alt="Más de cinco años de experiencia" />
+    <a href="https://www.linkedin.com/in/alex-espinosa-12327b1a5/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <img src="https://img.shields.io/badge/Ubicación-Quito%2C%20Ecuador-102A43?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Quito, Ecuador" />
+    <img src="https://img.shields.io/badge/Experiencia-5%2B%20años-2F5597?style=for-the-badge" alt="Más de cinco años de experiencia" />
   </p>
+
+  <p><b>Mobile Developer con 5 años de experiencia</b> construyendo aplicaciones móviles robustas, escalables y orientadas a resultados. Me especializo en ecosistemas nativos (Android/iOS) y multiplataforma con Flutter. Mi enfoque combina la calidad del código y la arquitectura limpia con la entrega de valor real al negocio.</p>
 </div>
 
-## Sobre mí
+---
 
-Soy Ingeniero de Software con más de 5 años de experiencia en desarrollo web y móvil, especializado en inteligencia artificial generativa, RAG, visión por computadora y automatización.
+## 🚀 Habilidades Técnicas
 
-He trabajado integrando modelos de OpenAI, Gemini y Grok mediante Python y FastAPI, así como desarrollando soluciones con TensorFlow, Streamlit y Flutter. Me enfoco en crear productos de IA confiables, escalables y alineados con objetivos de negocio.
+| Desarrollo Móvil | Lenguajes | Herramientas, Cloud & Arquitectura |
+| :--- | :--- | :--- |
+| 📱 **Flutter** (Multiplataforma) | 🎯 **Dart** | ☁️ Firebase & Integración Cloud (Oracle OIC) |
+| 🤖 **Android** (Nativo) | ⚙️ **Kotlin** / Java | 🔄 CI/CD para aplicaciones móviles |
+| 🍏 **iOS** (Nativo) | 🍎 **Swift** | 🏗️ Arquitectura Limpia & Manejo de Estados |
+| 🔌 Integración de APIs REST | 🌐 JS / TypeScript | 🛠️ Git / GitHub / App Stores |
 
-Mi objetivo es convertir modelos y prototipos de IA en soluciones útiles: desde la preparación de datos y la evaluación hasta su integración en aplicaciones web y móviles.
+---
 
-## Tecnologías principales
+## 💼 Experiencia Profesional Destacada
 
-Inteligencia artificial y datos
+He trabajado en el ciclo de vida completo del desarrollo móvil, colaborando con equipos multidisciplinarios para entregar productos estables:
+* 🏗️ Desarrollo e implementación de aplicaciones móviles desde cero hasta su despliegue productivo en tiendas.
+* 🔗 Integración eficiente con servicios backend, APIs empresariales y plataformas en la nube.
+* 📈 **Logro destacado:** Lideré la implementación de una aplicación para la gestión de la cadena de suministro, logrando **optimizar la eficiencia operativa en un 20%**.
 
+---
 
+## 🧠 Proyectos Destacados (IA & Desarrollo)
 
-IA generativa
+### 🇪🇨 Ecuador Historical Generator & Validator
+Sistema multimodal (TFM) para generar y evaluar contenido sobre la historia y geografía cultural del Ecuador.
+* **Tecnología:** RAG sobre 100 registros históricos estructurados, APIs de OpenAI, Gemini y Grok.
+* **Impacto:** Textos e imágenes con *grounding* razonable orientados a difusión turística. Evaluado con 6 métricas automáticas y validado por especialistas.
 
+### 📚 Niños Lectores
+Ecosistema end-to-end de creación editorial asistido por IA para producir y comercializar cuentos infantiles.
+* **Producto:** Transformación de ideas narrativas en una trilogía de ebooks (PDF) dirigida a padres de niños de 2 a 5 años.
+* **Desarrollo:** Ingeniería de prompts para consistencia visual, empaquetado editorial y creación de Landing Page.
+* **Negocio:** Integración de una estrategia de marketing digital para captación de leads y ventas.
 
+### 🎨 HumanFace Generator
+Aplicación móvil que transforma bocetos en aproximaciones faciales realistas.
+* **Tecnología:** **Flutter** frontend integrado con un servicio de red neuronal generativa en Python.
+* **Funcionalidad:** Procesamiento asíncrono y regeneración progresiva del rostro en tiempo real.
 
-Desarrollo y despliegue
+### 🐕 Clasificador de Razas de Perros
+Proyecto de visión por computadora implementando redes neuronales convolucionales.
+* **Tecnología:** Pipeline de preprocesamiento e inferencia desplegado de forma interactiva con Streamlit.
 
+---
 
-
-Cloud
-
-
-
-## Proyectos destacados de IA
-
-🇪🇨 **Ecuador Historical Generator & Validator**
-
-Sistema multimodal desarrollado como Trabajo de Fin de Máster para generar y evaluar contenido histórico del Ecuador.
-
-Implementación de RAG sobre 100 registros históricos estructurados en JSON y CSV.
-
-Integración de las APIs de OpenAI, Gemini y Grok.
-
-Generación de textos e imágenes orientadas a difusión cultural y turística.
-
-Evaluación con seis métricas automáticas, un instrumento de 21 preguntas y cinco expertos.
-
-Validación mediante fuentes bibliográficas y especialistas en historia ecuatoriana.
-
-📚 **Niños Lectores**
-
-Flujo de creación editorial asistido por IA para producir cuentos educativos dirigidos a niños de 0 a 5 años.
-
-Conversión de ideas narrativas en manuscritos educativos.
-
-Ingeniería de prompts para mantener consistencia visual en personajes y escenas.
-
-Automatización de paquetes editoriales y publicación en múltiples formatos.
-
-Landing page para promoción, captación de leads y conexión con canales de venta.
-
-🐕 **Clasificador de razas de perros**
-
-Proyecto de visión por computadora para identificar razas de perros a partir de imágenes.
-
-Modelo basado en redes neuronales convolucionales.
-
-Pipeline de preprocesamiento e inferencia.
-
-Despliegue interactivo mediante Streamlit.
-
-🎨 **HumanFace Generator**
-
-Aplicación Flutter que integra una red neuronal generativa para transformar bocetos en aproximaciones faciales.
-
-Exposición del modelo mediante un servicio en Python.
-
-Procesamiento asíncrono de nuevos trazos.
-
-Regeneración progresiva del rostro en tiempo real.
-
-## Experiencia profesional
-
-**Software Engineer — CoreApps**
-
-México | abril de 2023 – febrero de 2026
-
-Construcción e integración de más de cinco aplicaciones web para personalizar procesos de cadena de suministro conectados con Oracle Cloud Fusion.
-
-Diseño, desarrollo y despliegue de nueve módulos móviles para la gestión de procesos empresariales.
-
-Integración de servicios REST y soluciones multiplataforma desde la implementación hasta el despliegue.
-
-## Formación
-
-Máster Oficial en Inteligencia Artificial — UNIR, 2025–2026.
-
-Ingeniería de Software — Universidad de las Fuerzas Armadas ESPE, 2022.
-
-## Certificaciones destacadas
-
-Oracle Cloud Infrastructure 2025 Certified Application Integration Professional.
-
-Fusion Cloud Applications CX Process Essentials Certified — Rel 1.
-
-Educación Continua en Liderazgo — University of Miami.
-
-Azure Fundamentals y AWS Cloud Practitioner — UNIR.
-
-Scrum Master y Scrum Fundamentals.
-
-## Contacto
-
-📍 Quito, Ecuador
-
-📧 alexef1998@live.com
-
-💻 github.com/Gabonauta
+## 🎯 Enfoque y Evolución
+Me caracterizo por una mentalidad analítica orientada a soluciones. Actualmente, además del desarrollo móvil puro, continúo expandiendo mis capacidades hacia la integración de servicios cloud (como tecnologías Oracle), automatización y desarrollo de soluciones digitales que conecten la experiencia móvil con lógicas empresariales complejas.
 
 <div align="center">
-  <strong>Disponible para oportunidades como AI Engineer, Full-Stack AI Engineer o Software Engineer con enfoque en IA.</strong>
+  <i>⭐ ¡Gracias por visitar mi perfil! Siéntete libre de explorar mis repositorios.</i>
 </div>
