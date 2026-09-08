@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/badge/Experiencia-5%2B%20años-2F5597?style=for-the-badge" alt="Más de cinco años de experiencia" />
   </p>
 
-  <p><b>Mobile Developer con 5 años de experiencia</b> construyendo aplicaciones móviles robustas, escalables y orientadas a resultados. Me especializo en ecosistemas nativos (Android/iOS) y multiplataforma con Flutter. Mi enfoque combina la calidad del código y la arquitectura limpia con la entrega de valor real al negocio.</p>
+  <p><b>Ingeniero de Software con 5 años de experiencia</b> construyendo aplicaciones móviles y web robustas, escalables y orientadas a resultados. Me especializo en ecosistemas web, nativos (Android/iOS) y multiplataforma con Flutter. Mi enfoque combina la calidad del código y la arquitectura limpia con la entrega de valor real al negocio.</p>
 </div>
 
 ---
@@ -58,11 +58,6 @@ Aplicación móvil que transforma bocetos en aproximaciones faciales realistas.
 * **Tecnología:** **Flutter** frontend integrado con un servicio de red neuronal generativa en Python.
 * **Funcionalidad:** Procesamiento asíncrono y regeneración progresiva del rostro en tiempo real.
 
-### 🐕 Clasificador de Razas de Perros
-Proyecto de visión por computadora implementando redes neuronales convolucionales.
-* **Tecnología:** Pipeline de preprocesamiento e inferencia desplegado de forma interactiva con Streamlit.
-
----
 
 ## 🎯 Enfoque y Evolución
 Me caracterizo por una mentalidad analítica orientada a soluciones. Actualmente, además del desarrollo móvil puro, continúo expandiendo mis capacidades hacia la integración de servicios cloud (como tecnologías Oracle), automatización y desarrollo de soluciones digitales que conecten la experiencia móvil con lógicas empresariales complejas.
