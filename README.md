@@ -2,7 +2,7 @@
   <img src="https://github.com/Gabonauta.png" width="150" alt="Fotografía de Alex Espinosa" style="border-radius: 50%;" />
 
   <h1>👋 Hola, soy Alex Espinosa</h1>
-  <h3>Mobile Developer | Flutter · Android · iOS</h3>
+  <h3>Software Engineer | Web · Android · iOS · IA</h3>
 
   <p>
     <a href="mailto:alexef1998@live.com">
